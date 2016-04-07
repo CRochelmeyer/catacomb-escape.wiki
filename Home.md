@@ -7,19 +7,6 @@
 Provisional logo and topline description of the game. Keep narrative content to a minimum. 
 Index of pages in the wiki broken down into sub-sections as follows
 
-The platform
-
-What delivery platform do you propose (web, mobile, PC etc) and why?
-Why is your project uniquely suited to this/these platform/s
-
-The brand identity and intended audience
-
-What makes your product unique in terms of its branding?
-What kinds of concepts and emotions you aim to associate with the brand?
-In this instance the brand is simultaneously the game, the developer and the publisher, who all may convey very particular characteristics that you wish to leverage.
-Present an overview of your target demographic
-Substantiate your claim with reference to government, industry or academically-sourced statistics.
-
 The machinery
 
 What are the mechanics, rules and economies you’re basing your project around? What are the larger meta-structures?
