@@ -1,4 +1,4 @@
-![EXcavator Logo]([[https://github.com/CRochelmeyer/catacomb-escape/WikiImages/EXcavatorLogo.jpg]])
+![EXcavator Logo]([[https://github.com/CRochelmeyer/catacomb-escape/WikiImages/EXcavatorLogo.png]])
 
 # What is EXcavator?
 
