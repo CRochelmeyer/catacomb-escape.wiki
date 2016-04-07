@@ -2,17 +2,22 @@
 
 # The Team
 
-#### Calvin Winner Liemena
+**Calvin Winner Liemena**
+: 3rd year double degree student: project designer and artist.
 
-#### Calvin Kho
+**Calvin Kho**
+: 3rd year Games Development student - programmer.
 
-#### Claire Rochelmeyer
+**Claire Rochelmeyer**
+: 3rd year double degree student - project manager and designer.
 
-#### Mike Murphy
+**Mike Murphy**
+: 3rd year Games Design student - project artist and animator.
 
-#### John Kousoris
+**John Kousoris**
+: Artist additional sound designer.
 
-#### Hung Che
+**Hung Che**
+: 3rd year Games Development student - programmer.
 
 
-Who is in the team and what skills will they bring to your project? Roles and responsibilities
