@@ -1,4 +1,4 @@
-![EXcavator Logo]([[https://github.com/CRochelmeyer/catacomb-escape/WikiImages/EXcavatorLogo.png]])
+![EXcavator Logo](https://github.com/CRochelmeyer/catacomb-escape/blob/master/WikiImages/EXcavatorLogo.png)
 
 # The Team
 
