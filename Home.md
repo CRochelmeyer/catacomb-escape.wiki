@@ -7,10 +7,6 @@
 Provisional logo and topline description of the game. Keep narrative content to a minimum. 
 Index of pages in the wiki broken down into sub-sections as follows
 
-The team
-
-Who is in the team and what skills will they bring to your project? Roles and responsibilities
-
 The platform
 
 What delivery platform do you propose (web, mobile, PC etc) and why?
