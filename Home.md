@@ -2,8 +2,9 @@
 
 # What is EXcavator?
 
-Provisional logo and topline description of the game. Keep narrative content to a minimum. 
-Index of pages in the wiki broken down into sub-sections as follows
+Provisional logo and topline description of the game. Keep narrative content to a minimum
+
+EXcavator is a drag and drop, tile-laying game where the player must create a labyrinth of paths to explore 
 
 The wiki may also include pages for additional or archival project reference / details, such as:
 
