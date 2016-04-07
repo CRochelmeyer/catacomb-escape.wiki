@@ -1,3 +1,5 @@
+![EXcavator Logo]([[https://github.com/CRochelmeyer/catacomb-escape/WikiImages/EXcavatorLogo.jpg]])
+
 [[WikiImages/EXcavatorLogo.jpg]]
 
 Welcome to the catacomb-escape wiki!
