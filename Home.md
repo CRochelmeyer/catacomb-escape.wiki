@@ -4,7 +4,7 @@
 
 # What is EXcavator?
 
-EXcavator is a drag and drop, tile-laying game where the player must create a labyrinth of paths to explore the depths of the catacombs. Build for a mobile platform from a side-on perspective, the player will encounter enemies and traps while collecting new equipment and replenishing their stamina for longer exploration.
+EXcavator is a drag and drop, tile-laying game where the player must create a labyrinth of paths to explore the depths of the catacombs. Built for a mobile platform from a side-on perspective, the player will encounter enemies and traps, collect new equipment and replenish their stamina for longer exploration.
 
 Provisional logo and topline description of the game. Keep narrative content to a minimum
 
