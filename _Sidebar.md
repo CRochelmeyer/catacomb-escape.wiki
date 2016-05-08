@@ -1,4 +1,4 @@
-* [[EXcavator Design Document]]
+[[Home]]
 * [[The Team]]
 * [[Platform]]
 * [[Machinery]]
