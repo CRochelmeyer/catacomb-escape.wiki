@@ -51,4 +51,17 @@
 
 ## Software Design
 
-<img src="https://github.com/CRochelmeyer/catacomb-escape/blob/master/WikiImages/uml_class_diagram.png" alt="UML Diagram">
+<img src="https://github.com/CRochelmeyer/catacomb-escape/blob/master/WikiImages/ExcModel.png" alt="UML Diagram">
+
+Software Design Documentation
+The figure provided is the domain model of our typical game level, showing the key objects within the level. We are using Unity to develop out game thus all of these objects would be accompanied with scripts to allow them to function as intended and play their role in the game. This documentation will focus on our approach to this game in terms of software and how it operates to deliver the designed game experience.
+
+We decided to use a 2D array of a custom class Tile as our core game logic or brain and all actions would be reflected on this 2D array which will then be displayed and drawn/updated in game to represent the 2D array visually for the player.
+The Tile class is a key feature in our design, it should provide necessary details for all the core aspects of the game such as movement validation methods, variables storing information of the tile itself such as entry’s, activity, occupied, ID, sprite name and board location. This will allow us to make use of the 2D array effectively for the core aspects of the game as well as providing necessary information to draw and update the game board.
+The Tile class would be further expanded by having child classes for Event or special tiles.
+
+A core aspect that is not shown in the model is the script that allows us to locate where the user wants to place tiles and determine which 2D array Tile slot it falls into, to have the array updated and then having the board updated as well. This will be the link between the game logic 2D array Tile board and the displayed board itself and a means for cross communication. This link is handled by the Draggable script, Panels script and GameLogic script.
+
+Aspects that make use of the link between the 2d Array tile board would be the Player object to identify its located area on both the 2d array tile board and the board itself to draw and update its location. Player’s hand which are tile objects that the player drags into the board itself which is then updated on both 2d array tile board and the board itself.
+
+That is our software approach to the game, having the visualisation of the game object and the game logic itself separated and using a link/communication between these 2 entities to operate our game.
