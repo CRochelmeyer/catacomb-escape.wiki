@@ -36,4 +36,14 @@
 **Student No:** 1799215 <br \>
 **Primary Role:** Programmer <br \>
 
+##Steph Lieu
+
+**Student No:** 7683804 <br \>
+**Primary Role:** 2D Artist <br \>
+
+##Nick Wain
+
+**Student No:** 9992057 <br \>
+**Primary Role:** Programmer <br \>
+
 
